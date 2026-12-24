@@ -1,9 +1,9 @@
 {
-  "name": "zuno-app",
-  "productName": "Zuno App",
+  "name": "simple-calculator-89s",
+  "productName": "Simple Calculator",
   "version": "1.0.0",
   "private": true,
-  "description": "App generated with Zuno",
+  "description": "Simple calculator web app for Android APK build",
   "main": "electron/main.js",
   "scripts": {
     "start": "electron .",
@@ -19,8 +19,8 @@
     "electron-builder": "^25.1.8"
   },
   "build": {
-    "appId": "com.zuno.generated",
-    "productName": "Zuno App",
+    "appId": "com.zuno.simplecalculator89s",
+    "productName": "Simple Calculator",
     "directories": {
       "output": "dist"
     },
